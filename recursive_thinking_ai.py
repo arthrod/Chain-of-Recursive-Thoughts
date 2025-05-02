@@ -35,7 +35,7 @@ class EnhancedRecursiveThinkingChat:
         }
         
         try:
-            response = requests.post(self.base_url, headers=self.headers, json=payload, stream=stream)
+            response = requests.post(self.base_url, headers=self.headers, json=payload, stream=stream, timeout=60)
             response.raise_for_status()
             
             if stream:
