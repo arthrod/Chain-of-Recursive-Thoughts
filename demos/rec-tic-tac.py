@@ -1,6 +1,6 @@
 import tkinter as tk
 from tkinter import messagebox
-import random
+import secrets
 
 def print_board(board):
     for row in board:
@@ -25,7 +25,7 @@ def check_draw(board):
 
 def ai_move(board):
     empty_cells = [(i, j) for i in range(3) for j in range(3) if board[i][j] == ' ']
-    return random.choice(empty_cells)
+    return secrets.choice(empty_cells)
 
 def on_button_click(row, col):
     global current_player
